@@ -18,7 +18,7 @@ pathspec==0.12.1
 platformdirs==4.2.2
 psycopg2-binary==2.9.9
 python-dateutil==2.9.0.post0
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 requests==2.32.3
 requests-toolbelt==1.0.0
 s3transfer==0.10.1
